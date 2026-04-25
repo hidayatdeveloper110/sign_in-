@@ -1,0 +1,152 @@
+ /* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* BACKGROUND ANIMATION */
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  background: linear-gradient(270deg, #1e1e2f, #3a0ca3, #7209b7, #4361ee);
+  background-size: 800% 800%;
+  animation: gradientMove 12s ease infinite;
+}
+
+@keyframes gradientMove {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* GLASS CONTAINER */
+.container {
+  backdrop-filter: blur(15px);
+  background: rgba(255, 255, 255, 0.08);
+  border-radius: 15px;
+  padding: 40px;
+  width: 300px;
+  text-align: center;
+
+  box-shadow: 0 0 25px rgba(114, 9, 183, 0.6);
+
+  animation: fadeIn 1s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* TITLE */
+h2 {
+  color: white;
+  margin-bottom: 20px;
+  letter-spacing: 1px;
+}
+
+/* INPUT FIELD */
+input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+
+  border-radius: 8px;
+  border: none;
+  outline: none;
+
+  background: rgba(255, 255, 255, 0.1);
+  color: white;
+
+  transition: 0.3s;
+}
+
+/* INPUT FOCUS EFFECT */
+input:focus {
+  transform: scale(1.05);
+  box-shadow: 0 0 10px #7209b7;
+}
+
+/* PASSWORD BOX */
+.password-box {
+  position: relative;
+}
+
+/* EYE ICON */
+.password-box span {
+  position: absolute;
+  right: 10px;
+  top: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.password-box span:hover {
+  transform: scale(1.2);
+}
+
+/* BUTTON */
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 15px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: linear-gradient(45deg, #7209b7, #4361ee);
+  color: white;
+
+  cursor: pointer;
+  transition: 0.4s;
+}
+
+/* BUTTON HOVER */
+button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 0 15px #7209b7;
+}
+
+/* LINK */
+p {
+  margin-top: 15px;
+  color: white;
+}
+
+a {
+  color: #4cc9f0;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  text-shadow: 0 0 10px #4cc9f0;
+}
+
+/* ERROR TEXT */
+.error {
+  color: #ff4d6d;
+  font-size: 12px;
+  margin-top: 5px;
+  animation: shake 0.3s;
+}
+
+/* ERROR SHAKE */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(-5px); }
+  50% { transform: translateX(5px); }
+  75% { transform: translateX(-5px); }
+  100% { transform: translateX(0); }
+}
