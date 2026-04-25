@@ -1,4 +1,6 @@
- <!DOCTYPE html>
+<!--short sign in website!-->
+
+<!DOCTYPE html>
 <html>
 <head>
   <title>Sign In</title>
@@ -6,16 +8,20 @@
 </head>
 <body>
 
+ <!--container!-->
+ 
 <div class="container">
   <h2>Sign In</h2>
 
   <input type="email" id="loginEmail" placeholder="Email">
 
+ <!--password-box!-->
   <div class="password-box">
     <input type="password" id="loginPassword" placeholder="Password">
     <span onclick="togglePassword('loginPassword', this)">👁</span>
   </div>
 
+ <!--login-buttons!-->
   <button onclick="login()">Login</button>
 
   <p>Don't have an account?
